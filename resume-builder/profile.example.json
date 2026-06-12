@@ -1,0 +1,36 @@
+{
+  "_说明": "复制本文件为 profile.json 后填写真实信息。项目经历(projects) 由 /resume-from-git 生成 projects.json，或参考 projects.example.json 手填。下划线开头字段会被忽略。avatar 支持本地图片路径或图片 URL，留空则不显示头像。",
+  "theme": { "primary": "#790FAE", "textColor": "#555555", "fontSize": "14px", "lineHeight": "1.7" },
+  "basics": {
+    "name": "张三",
+    "title": "Web 前端工程师",
+    "meta": ["5 年经验", "求职意向：前端开发"],
+    "phone": "138-0000-0000",
+    "email": "you@example.com",
+    "github": "https://github.com/yourname",
+    "website": "",
+    "location": "深圳",
+    "avatar": ""
+  },
+  "skills": [
+    "熟练掌握 HTML5 / CSS3 / JavaScript(ES6+) / TypeScript",
+    "熟练使用 Vue 2/3 全家桶（Vue Router、Vuex / Pinia）进行大型前端应用开发",
+    "熟悉 Webpack、Vite 等前端工程化工具与构建优化",
+    "了解 Node.js 后端开发与常见数据库",
+    "掌握微信小程序 / UniApp 跨端开发"
+  ],
+  "openSource": [],
+  "work": [
+    {
+      "company": "某某科技有限公司",
+      "period": "2022.01 - 至今",
+      "bullets": [
+        "负责核心业务系统前端开发与持续迭代",
+        "主导若干关键模块从设计到上线的全过程"
+      ]
+    }
+  ],
+  "education": [
+    { "school": "某某大学", "tags": ["本科"], "period": "2014.09 - 2018.06", "detail": "计算机科学与技术" }
+  ]
+}

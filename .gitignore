@@ -1,0 +1,13 @@
+# 个人隐私数据 — 绝不提交
+resume-builder/profile.json
+resume-builder/projects.json
+resume-builder/projects.full.json
+resume-builder/dist/
+resume-builder/*.JPG
+resume-builder/*.jpg
+resume-builder/*.jpeg
+resume-builder/*.png
+
+# 系统 / 依赖
+.DS_Store
+node_modules/

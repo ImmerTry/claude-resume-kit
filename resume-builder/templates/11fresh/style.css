@@ -1,0 +1,72 @@
+/* 11fresh — 清新单栏简历模板（还原 CodeCV 11fresh：主色 #790FAE / 字色 #555 / Nunito / 单栏）
+   主题变量由 build.js 在本文件前注入一段 :root 覆盖默认值。 */
+:root{
+  --primary:#790FAE;
+  --text:#555;
+  --fs:14px;
+  --lh:1.7;
+  --name:#1f2937;
+  --muted:#8a8a8a;
+  --line:#ececec;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+@page{ size:A4; margin:0; }
+html,body{ background:#fff; }
+body{
+  font-family:"Nunito","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",-apple-system,sans-serif;
+  color:var(--text); font-size:var(--fs); line-height:var(--lh);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.resume{ width:794px; min-height:1123px; margin:0 auto; padding:40px 46px; background:#fff; }
+
+/* 屏幕预览：模拟 A4 纸张居中、灰底投影；导出 PDF/PNG 时不影响纸面 */
+@media screen{
+  body{ background:#e9e9ee; padding:28px 0; }
+  .resume{ box-shadow:0 6px 28px rgba(0,0,0,.14); }
+}
+
+/* ---- 头部 ---- */
+.hd{ display:flex; justify-content:space-between; align-items:flex-start; gap:24px;
+  padding-bottom:14px; border-bottom:2px solid var(--primary); }
+.hd-main{ flex:1 1 auto; min-width:0; }
+.name{ font-size:25px; font-weight:800; color:var(--name); letter-spacing:.5px; }
+.name .title{ font-size:16px; font-weight:600; color:var(--primary); margin-left:8px; }
+.meta{ display:flex; flex-wrap:wrap; gap:5px 36px; margin-top:12px; font-size:13px; color:#666; }
+.meta-col{ display:flex; flex-direction:column; gap:5px; }
+.meta p{ display:flex; align-items:center; gap:7px; margin:0; }
+.meta a{ color:#666; text-decoration:none; }
+.meta svg{ width:14px; height:14px; fill:var(--primary); flex:0 0 auto; }
+.avatar{ width:86px; height:86px; border-radius:50%; object-fit:cover; flex:0 0 auto;
+  border:3px solid #f1ebf6; }
+
+/* ---- 区块标题 ---- */
+.sec{ margin-top:11px; }
+.sec-t{ display:flex; align-items:center; gap:8px; font-size:16px; font-weight:700;
+  color:var(--primary); padding-bottom:6px; margin-bottom:8px; border-bottom:1px solid var(--line); }
+.sec-t .ico{ display:inline-block; width:4px; height:15px; border-radius:2px; background:var(--primary); }
+
+/* ---- 技能 ---- */
+.skills{ list-style:none; }
+.skills li{ position:relative; padding-left:16px; margin:3px 0; }
+.skills li::before{ content:""; position:absolute; left:0; top:9px; width:5px; height:5px;
+  border-radius:50%; background:var(--primary); }
+
+/* ---- 通用条目（开源/工作/项目/教育） ---- */
+.item{ margin:6px 0; }
+.item-hd{ break-after:avoid; page-break-after:avoid; }
+.item-hd{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.item-name{ font-weight:700; color:var(--name); font-size:14.5px; }
+.item-name .role{ font-weight:600; color:var(--primary); font-size:13px; margin-left:6px; }
+.item-time{ color:var(--muted); font-size:12.5px; flex:0 0 auto; white-space:nowrap; }
+.item-bg{ color:#6b6b6b; margin:3px 0; }
+.item-bg b{ color:var(--primary); font-weight:600; }
+.item-desc{ margin:3px 0; }
+.bullets{ list-style:none; margin:4px 0 0; }
+.bullets li{ position:relative; padding-left:16px; margin:1px 0; }
+.bullets li::before{ content:""; position:absolute; left:0; top:9px; width:5px; height:5px;
+  border-radius:50%; background:var(--primary); }
+
+/* ---- 985/211 等标签 ---- */
+.tags{ display:inline-flex; gap:5px; margin-left:8px; vertical-align:middle; }
+.tags b{ font-size:11px; font-weight:600; color:var(--primary); background:rgba(121,15,174,.08);
+  border:1px solid rgba(121,15,174,.25); border-radius:3px; padding:0 6px; line-height:17px; }
